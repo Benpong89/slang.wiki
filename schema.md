@@ -58,7 +58,6 @@
 | ------------- | ------------- |------------- |
 | `id`  | integer  |not null, primary key |
 | `author_id` | integer  |not null, indexed, foreign key |
-| `message_type` | string  | not null |
 | `message_body`  | string  |not null |
 | `created_at`  | datetime  |not null |
 | `updated_at`  | datetime  |not null |
