@@ -24,7 +24,8 @@
 | ------------- | ------------- |------------- |
 | id  | integer  |not null, primary key |
 | channel_name  | string |not null, indexed |
-| user_id | integer  |not null, indexed, foreign key |
+| member_id | integer  |not null, indexed, foreign key |
+| channel_body  | array |not null|
 | created_at  | datetime  |not null  |
 | updated_at  | datetime  |not null |
 
@@ -32,6 +33,7 @@
 | column name  | data type |details |
 | ------------- | ------------- |------------- |
 | id  | integer  |not null, primary key |
-| user_id | integer  |not null, indexed, foreign key |
+| member_id | integer  |not null, indexed, foreign key |
+| message_body  | array |not null|
 | created_at  | datetime  |not null  |
 | updated_at  | datetime  |not null |
