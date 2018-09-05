@@ -28,6 +28,8 @@
 | channel_body  | array |not null|
 | created_at  | datetime  |not null  |
 | updated_at  | datetime  |not null |
+* member_id references users
+* index on member_id
 
 ## direct_messages
 | column name  | data type |details |
