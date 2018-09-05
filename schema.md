@@ -12,6 +12,8 @@
 | `session_token` | string  |not null, indexed, unique  |
 | `created_at`  | datetime  |not null  |
 | `updated_at`  | datetime  |not null |
+* `channel_id` references `channels`
+* `dm_id` references `direct_messages`
 * index on `username, unique: true`
 * index on `session_token, unique:true`
 
