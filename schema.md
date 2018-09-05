@@ -35,6 +35,7 @@
 | `channel_name`  | string |not null, indexed |
 | `message_id`  | integer  |not null, indexed, foreign key |
 | `conversation_id`  | integer  |not null, indexed, foreign key |
+| `channel_group_id`  | integer  |not null, indexed, foreign key |
 | `created_at`  | datetime  |not null |
 | `updated_at`  | datetime  |not null |
 * `message_id` references `messages`
@@ -44,9 +45,9 @@
 | column name  | data type |details |
 | ------------- | ------------- |------------- |
 | `id`  | integer  |not null, primary key |
-| `member_id` | integer  |not null, indexed, foreign key |
 | `message_id`  | integer  |not null, indexed, foreign key |
 | `conversation_id`  | integer  |not null, indexed, foreign key |
+| `direct_message_group_id`  | integer  |not null, indexed, foreign key |
 | `created_at`  | datetime  |not null |
 | `updated_at`  | datetime  |not null |
 * `member_id` references `users`
