@@ -14,12 +14,17 @@
 * index on username, unique: true
 * index on session_token, unique:true
 
+## Livechat
+| column name  | data type |details |
+| ------------- | ------------- |------------- |
+| id  | integer  |not null, primary key |
+
 ## channels
 | column name  | data type |details |
 | ------------- | ------------- |------------- |
 | id  | integer  |not null, primary key |
 | channel_name  | string |not null, indexed |
-| members | array  |not null, indexed |
+| user_id | integer  |not null, indexed, foreign key |
 | created_at  | datetime  |not null  |
 | updated_at  | datetime  |not null |
 
@@ -27,7 +32,6 @@
 | column name  | data type |details |
 | ------------- | ------------- |------------- |
 | id  | integer  |not null, primary key |
-| sender_id  | string |not null, indexed, foreign key |
-| receiver_id  | string |not null, indexed, foreign key |
+| user_id | integer  |not null, indexed, foreign key |
 | created_at  | datetime  |not null  |
 | updated_at  | datetime  |not null |
