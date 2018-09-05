@@ -27,12 +27,10 @@
 | `id`  | integer  |not null, primary key |
 | `channel_name`  | string |not null, indexed |
 | `member_id` | integer  |not null, indexed, foreign key |
-| `channel_body`  | array |not null|
-| `message_body`  | string  |not null |
+| `message_body`  | string |not null|
 | `created_at`  | datetime  |not null |
 | `updated_at`  | datetime  |not null |
 * `member_id` references `users`
-* `message_body` references `live_chats`
 * index on `member_id`
 
 ## direct_messages
@@ -40,10 +38,11 @@
 | ------------- | ------------- |------------- |
 | `id`  | integer  |not null, primary key |
 | `member_id` | integer  |not null, indexed, foreign key |
-| `dm_body`  | array |not null|
-| `message_body`  | string  |not null, foreign key |
+| `message_body`  | string  |not null |
 | `created_at`  | datetime  |not null |
 | `updated_at`  | datetime  |not null |
 * `member_id` references `users`
 * `message_body` references `live_chats`
 * index on `member_id`
+
+message body indexed with message id
