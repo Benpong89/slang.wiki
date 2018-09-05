@@ -14,10 +14,12 @@
 * index on `username, unique: true`
 * index on `session_token, unique:true`
 
-## Livechat
+## live_chat
 | column name  | data type |details |
 | ------------- | ------------- |------------- |
 | id  | integer  |not null, primary key |
+| `user_id`  | integer  |not null, foreign key |
+| `message_body`  | string  |not null |
 
 ## channels
 | column name  | data type |details |
@@ -26,9 +28,11 @@
 | `channel_name`  | string |not null, indexed |
 | `member_id` | integer  |not null, indexed, foreign key |
 | `channel_body`  | array |not null|
+| `message_body`  | string  |not null |
 | `created_at`  | datetime  |not null |
 | `updated_at`  | datetime  |not null |
 * `member_id` references `users`
+* `message_body` references `live_chats`
 * index on `member_id`
 
 ## direct_messages
@@ -36,8 +40,10 @@
 | ------------- | ------------- |------------- |
 | `id`  | integer  |not null, primary key |
 | `member_id` | integer  |not null, indexed, foreign key |
-| `message_body`  | array |not null|
+| `dm_body`  | array |not null|
+| `message_body`  | string  |not null, foreign key |
 | `created_at`  | datetime  |not null |
 | `updated_at`  | datetime  |not null |
 * `member_id` references `users`
+* `message_body` references `live_chats`
 * index on `member_id`
