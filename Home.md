@@ -6,8 +6,8 @@ Welcome to the slang wiki!
 
 * [MVP list](mvp-list)
 * [Schema](schema)
-* [Backend routes](backend routes)
-* [Frontend routes](frontend routes)
+* [Backend routes](backend-routes)
+* [Frontend routes](frontend-routes)
 * [Sample State](sample-state)
 * [Component Hierarchy](component-hierarchy)
 * [Wireframes](wireframes)
