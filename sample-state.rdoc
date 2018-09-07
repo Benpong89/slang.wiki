@@ -65,13 +65,14 @@
       },
     },
 
-     channels: {
+    channels: {
       1: {
         id: 1,
         name: "Slang is the best thing every!"
         description: "Tell me more"
       },
     },
+
      direct_messages: {
       1: {
         id: 1,
