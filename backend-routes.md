@@ -10,9 +10,9 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `subscriptions` (Do I have to route to any subscriptions?)
+### `subscriptions`
 * `POST /api/subscriptions` - create a new subscription
-* `DELETE /api/session` - delete a subscription(leaving a channel or DM)
+* `DELETE /api/subscriptions` - delete a subscription(leaving a channel or DM)
 ### `messages`
 * `POST /api/messages` - create new message
 * `PATCH /api/messages/:id` - edit a message
