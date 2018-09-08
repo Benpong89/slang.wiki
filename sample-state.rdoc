@@ -29,18 +29,24 @@
         username: "millenial_cool_kid",
         email: "tooCool@gmail.com"
         imgUrl: "best_pic.jpg"
+        subscribedChannels: [3]
+        subscribedDirectMessages: []
       },
       3: {
         id: 3,
         username: "whatisavacadotoast",
         email: "formalname@yahoo.com"
         imgUrl: "best_pic_2.jpg"
+        subscribedChannels: [3]
+        subscribedDirectMessages: []
       },
       12: {
         id: 12,
         username: "ben",
         email: "ben@gmail.com"
         imgUrl: "bester_pic.jpg"
+        subscribedChannels: []
+        subscribedDirectMessages: []
       },
     }
 
@@ -70,12 +76,14 @@
         id: 1,
         name: "Slang is the best thing every!"
         description: "Tell me more"
+        subscriberIds: [7, 3]
       },
     },
 
      direct_messages: {
       1: {
         id: 1,
+        subscriberIds: [12]
       },
     },
   },
