@@ -21,5 +21,5 @@ The following routes, defined in App, will render components between NavBar and 
   * ChannelShow
   * MessageForm
 * /directmessages/:directMessagesId
-  * DirectMessageForm
+  * DirectShow
   * MessageForm
