@@ -9,5 +9,3 @@ Welcome to the slang wiki!
 * [Backend routes](backend-routes)
 * [Frontend routes](frontend-routes)
 * [Sample State](sample-state)
-* [Component Hierarchy](component-hierarchy)
-* [Wireframes](wireframes)
