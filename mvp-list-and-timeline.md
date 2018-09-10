@@ -23,22 +23,22 @@
 * Style channel page.
 
 ### W9D1
-*Start implementing Channel feature. This includes:
-  *Create numerous channels/ give users the ability to create channels
-  *Show list of Channels on the left of user log in page like in Slack
-  *make channels private to some users/give users the ability to subscribe to channels
+* Start implementing Channel feature. This includes:
+  * Create numerous channels/ give users the ability to create channels
+  * Show list of Channels on the left of user log in page like in Slack
+  * make channels private to some users/give users the ability to subscribe to channels
 
 ### W9D2
-*Complete implementing Channel feature
-*Start implementing single DM feature. This includes:
-  *Give users the ability to search for other users
+* Complete implementing Channel feature
+* Start implementing single DM feature. This includes:
+  * Give users the ability to search for other users
 
 ### W9D3
-*Complete implementing single DM feature
-*Start implementing multi DM feature. This includes:
-  *DM channels can have multiple users. Similar to Chnnales
+* Complete implementing single DM feature
+* Start implementing multi DM feature. This includes:
+  * DM channels can have multiple users. Similar to Chnnales
 
 ### W9D4
-*Complete multi DM feature.
-*Style finishing touches
-*Start bonuses (lol)
+* Complete multi DM feature.
+* Style finishing touches
+* Start bonuses (lol)
