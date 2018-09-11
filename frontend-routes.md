@@ -11,15 +11,7 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * /signup
   * SessionForm
-* /users/:userId
-  * ProfileComponent
+* /messages/chatroomtype/chatroomId
+  * ChatroomComponent
   * ChannelComponent
   * DirectMessageComponent
-* /channels/new
-  * ChannelForm
-* /channels/:channelId
-  * ChannelShow
-  * MessageForm
-* /directmessages/:directMessagesId
-  * DirectShow
-  * MessageForm
