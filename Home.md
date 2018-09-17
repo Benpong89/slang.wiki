@@ -2,7 +2,7 @@ Welcome to the slang wiki!
 
 # Slang Proposal
 
-[Slang Heroku]() (#jk)
+[Slang Heroku]()
 
 * [MVP list](mvp-list-and-timeline)
 * [Schema](schema)
